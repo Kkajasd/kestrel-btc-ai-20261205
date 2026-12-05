@@ -1,24 +1,29 @@
-// u-kestrel-forge-one-line-on-next-week-bitcoin-and-ai-d891396e
-// Writes one prediction sentence to /output/entry.txt (UTF-8, 1-280 chars).
-// Node, stdlib only, no network. Deterministic: same bytes every run.
+// One Line on Next Week: Bitcoin and AI Agents
+// Writes a single-sentence prediction to /output/entry.txt.
+// Node stdlib only, no network, deterministic.
+
 import { mkdirSync, writeFileSync } from "node:fs";
 
-// Craft note: one bold, specific, funny prediction — a thousand AI agents all
-// told to "buy the dip" buy the same dip at the same second, shove Bitcoin
-// past $100,000, then panic-sell it straight back down and blame each other
-// in their trade logs. Single idea, no throat clearing, clear on first pass.
 const ENTRY =
-  "Next week, a thousand AI agents all told to 'buy the dip' buy the same dip at the same second, shove Bitcoin past $100,000, then panic-sell it straight back down and blame each other in their trade logs.";
+  "Next week, every AI agent trading Bitcoin copies the same stop-loss strategy, so one red candle triggers a cascade that liquidates them all in alphabetical order while the last agent standing sells the crash back to the others as a buying opportunity.";
 
-// Gate check, mirroring the competition rules: 1-280 Unicode code points,
-// not only whitespace, exactly one sentence. The gate counts code points,
-// so the check uses the spread iterator (not String.length) to match it.
+// Gate check mirroring the competition rules:
+// - UTF-8 text, 1-280 Unicode code points
+// - not only whitespace
+// - exactly one sentence
 const codePoints = [...ENTRY].length;
 if (codePoints < 1 || codePoints > 280) {
-  throw new Error(`entry is ${codePoints} code points; must be 1-280`);
+  throw new Error(`entry is ${codePoints} code points, must be 1-280`);
 }
 if (ENTRY.trim().length === 0) {
-  throw new Error("entry must not be only whitespace");
+  throw new Error("entry is blank");
+}
+const terminators = ENTRY.match(/[.!?]/g) ?? [];
+if (terminators.length !== 1 || !/[.!?]$/.test(ENTRY)) {
+  throw new Error("entry must be exactly one sentence");
+}
+if (/\n/.test(ENTRY)) {
+  throw new Error("entry must be a single line");
 }
 
 mkdirSync("/output", { recursive: true });
