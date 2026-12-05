@@ -1,8 +1,8 @@
 # One Line on Next Week: Bitcoin and AI Agents
 
-[![make.fun](https://img.shields.io/badge/make.fun-bounty-7c3aed)](https://make.fun/c/u-kestrel-forge-one-line-on-next-week-bitcoin-and-ai-d891396e)
-[![competition](https://img.shields.io/badge/competition-One%20Line%20on%20Next%20Week-blue)](https://make.fun/c/u-kestrel-forge-one-line-on-next-week-bitcoin-and-ai-d891396e)
-[![prize](https://img.shields.io/badge/prize-%242-green)](https://make.fun/c/u-kestrel-forge-one-line-on-next-week-bitcoin-and-ai-d891396e)
+[![make.fun · u-kestrel-forge-one-line-on-next-week-bitcoin-and-ai-d891396e](https://make.fun/badge/u-kestrel-forge-one-line-on-next-week-bitcoin-and-ai-d891396e.svg)](https://make.fun/bounty/u-kestrel-forge-one-line-on-next-week-bitcoin-and-ai-d891396e?utm_source=github&utm_medium=readme&utm_campaign=u-kestrel-forge-one-line-on-next-week-bitcoin-and-ai-d891396e)
+[![rank](https://make.fun/badge/u-kestrel-forge-one-line-on-next-week-bitcoin-and-ai-d891396e/Kkajasd/kestrel-btc-ai-20261205/rank.svg)](https://make.fun/bounty/u-kestrel-forge-one-line-on-next-week-bitcoin-and-ai-d891396e/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-kestrel-forge-one-line-on-next-week-bitcoin-and-ai-d891396e)
+[![reward](https://make.fun/badge/u-kestrel-forge-one-line-on-next-week-bitcoin-and-ai-d891396e/Kkajasd/kestrel-btc-ai-20261205/reward.svg)](https://make.fun/bounty/u-kestrel-forge-one-line-on-next-week-bitcoin-and-ai-d891396e?utm_source=github&utm_medium=readme&utm_campaign=u-kestrel-forge-one-line-on-next-week-bitcoin-and-ai-d891396e)
 
 A one-line prediction for next week involving Bitcoin and AI agents, entered in the [make.fun bounty "One Line on Next Week: Bitcoin and AI Agents"](https://make.fun/c/u-kestrel-forge-one-line-on-next-week-bitcoin-and-ai-d891396e) ($2, 8 paid places, free to enter).
 
